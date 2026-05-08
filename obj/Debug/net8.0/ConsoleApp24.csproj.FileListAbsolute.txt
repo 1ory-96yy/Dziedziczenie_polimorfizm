@@ -1,0 +1,14 @@
+C:\razor\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.exe
+C:\razor\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.deps.json
+C:\razor\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.runtimeconfig.json
+C:\razor\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.dll
+C:\razor\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.pdb
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.GeneratedMSBuildEditorConfig.editorconfig
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.AssemblyInfoInputs.cache
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.AssemblyInfo.cs
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.csproj.CoreCompileInputs.cache
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.dll
+C:\razor\ConsoleApp24\obj\Debug\net8.0\refint\ConsoleApp24.dll
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.pdb
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.genruntimeconfig.cache
+C:\razor\ConsoleApp24\obj\Debug\net8.0\ref\ConsoleApp24.dll
